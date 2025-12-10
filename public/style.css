@@ -1,0 +1,35 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+}
+h1 {
+  text-align: center;
+}
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+nav a.active {
+  color: blue;
+  text-decoration: underline;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+input, button {
+  margin-top: 10px;
+  padding: 8px;
+}
+button {
+  background: #efefef;
+  border: 1px solid #000;
+  border-radius: 4px;
+  cursor: pointer;
+}

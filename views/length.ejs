@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Length Converter</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Unit Converter</h1>
+  <nav>
+    <a href="/length" class="active">Length</a>
+    <a href="/weight">Weight</a>
+    <a href="/temperature">Temperature</a>
+  </nav>
+
+  <% if (!result) { %>
+    <form action="/length" method="POST">
+      <label>Enter the length to convert</label>
+      <input type="number" name="value" required>
+
+      <label>Unit to convert from</label>
+      <input type="text" name="from" placeholder="e.g. ft" required>
+
+      <label>Unit to convert to</label>
+      <input type="text" name="to" placeholder="e.g. cm" required>
+
+      <button type="submit">Convert</button>
+    </form>
+  <% } else { %>
+    <h2>Result of your calculation</h2>
+    <p><%= result %></p>
+    <a href="/length"><button>Reset</button></a>
+  <% } %>
+</body>
+</html>
